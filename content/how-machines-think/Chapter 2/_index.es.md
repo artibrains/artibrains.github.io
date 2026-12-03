@@ -24,6 +24,9 @@ Usa las actividades interactivas para construir intuición ajustando parámetros
 - **[2.2 Visualizar el Descenso del Gradiente]({{% relref "/how-machines-think/Chapter 2/metodo-descenso-gradiente/Metodo-del-descenco-del-gradiente.es.md" %}})**  
    Visualiza cómo las actualizaciones iterativas mueven los parámetros hacia menor error.
 
+- **[2.3 ¿Qué es un modelo de IA? Entrenamiento e inferencia]({{% relref "/how-machines-think/Chapter 2/training-inference/training_inference.es.md" %}})**  
+   Un modelo como una máquina con ruedas: cómo las ajusta el entrenamiento y cómo las usa la inferencia. Con el vídeo.
+
 - **[2.5 Comparar Funciones de Coste]({{% relref "how-machines-think/Chapter 2/error-comparison/error_comparation.es.md" %}})**  
    Compara MAE vs. MSE y cómo cada una trata outliers.
 

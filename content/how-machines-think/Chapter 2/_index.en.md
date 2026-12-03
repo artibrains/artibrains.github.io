@@ -24,6 +24,9 @@ Use the interactive activities below to build intuition by manipulating paramete
 - **[2.2 Visualize Gradient Descent]({{% relref "/how-machines-think/Chapter 2/metodo-descenso-gradiente/Metodo-del-descenco-del-gradiente.en.md" %}})**  
    See how iterative updates move parameters toward lower error.
 
+- **[2.3 What Is an AI Model? Training and Inference]({{% relref "/how-machines-think/Chapter 2/training-inference/training_inference.en.md" %}})**  
+   A model as a machine with dials: how training tunes them and inference uses them. With the video.
+
 - **[2.5 Comparing Cost Functions]({{% relref "how-machines-think/Chapter 2/error-comparison/error_comparation.en.md" %}})**  
    Compare MAE vs. MSE and how each treats outliers.
 
