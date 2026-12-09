@@ -42,6 +42,12 @@ The prediction is still an **estimate**: it comes with the typical error we meas
 
 The two phases are not isolated: the predictions made during inference, once checked against what really happened, become new examples for the next round of training.
 
+## Printable infographic
+
+The whole video on two US Letter pages: the problem, the machine with its two dials, the two phases, and a review with five ideas the video had no room for, the key words and the chapters. Made for class, for revision, or for the wall.
+
+{{< infographic slug="ch02-what-is-an-ai-model" pages="2" title="Infographic: What Is an AI Model?" >}}
+
 {{% notice style="info" title="In the book" %}}
 This page accompanies **section 2.3, *Refining the model*** of *Artificial Brains: How Machines Learn to Think*, where Hazel Goodwin's notes for the AIA lay out the training and inference cycle with the hospital supply example.
 {{% /notice %}}

@@ -42,6 +42,12 @@ La predicción sigue siendo una **estimación**: viene con el error típico que 
 
 Las dos fases no están aisladas: las predicciones que se hacen en la inferencia, una vez contrastadas con lo que pasó de verdad, se convierten en ejemplos nuevos para el siguiente entrenamiento.
 
+## Infografía para imprimir
+
+Todo el vídeo en dos páginas A4: el problema, la máquina con sus dos ruedas, las dos fases y un repaso con cinco ideas que no cabían en el vídeo, las palabras clave y los capítulos. Pensada para clase, para repasar o para colgar en la pared.
+
+{{< infographic slug="ch02-que-es-un-modelo-de-ia" pages="2" title="Infografía: ¿Qué es un modelo de IA?" >}}
+
 {{% notice style="info" title="En el libro" %}}
 Esta página acompaña a la **sección 2.3** de *Cerebros Artificiales: Cómo aprenden las máquinas a pensar*, donde unas notas de la AIA explican el ciclo de entrenamiento e inferencia con el ejemplo de los suministros del hospital.
 {{% /notice %}}
