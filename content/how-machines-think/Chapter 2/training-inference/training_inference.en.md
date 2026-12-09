@@ -44,7 +44,7 @@ The two phases are not isolated: the predictions made during inference, once che
 
 ## Printable infographic
 
-The whole video on two US Letter pages: the problem, the machine with its two dials, the two phases, and a review with five ideas the video had no room for, the key words and the chapters. Made for class, for revision, or for the wall.
+What an AI model is, on two US Letter pages: the problem, the machine with its two dials, the two phases, and a review with five ideas to go further and the key words. Made for class, for revision, or for the wall.
 
 {{< infographic slug="ch02-what-is-an-ai-model" pages="2" title="Infographic: What Is an AI Model?" >}}
 

@@ -44,7 +44,7 @@ Las dos fases no están aisladas: las predicciones que se hacen en la inferencia
 
 ## Infografía para imprimir
 
-Todo el vídeo en dos páginas A4: el problema, la máquina con sus dos ruedas, las dos fases y un repaso con cinco ideas que no cabían en el vídeo, las palabras clave y los capítulos. Pensada para clase, para repasar o para colgar en la pared.
+Qué es un modelo de IA, en dos páginas A4: el problema, la máquina con sus dos ruedas, las dos fases y un repaso con cinco ideas para ir más allá y las palabras clave. Pensada para clase, para repasar o para colgar en la pared.
 
 {{< infographic slug="ch02-que-es-un-modelo-de-ia" pages="2" title="Infografía: ¿Qué es un modelo de IA?" >}}
 
