@@ -9,6 +9,8 @@ slug: "linear-regression-pseudocode"
 
 Linear regression is one of the foundational algorithms in machine learning. It finds the best-fitting line (or hyperplane) through data by minimizing the sum of squared errors between predictions and actual values.
 
+{{< youtube-video url="https://www.youtube.com/watch?v=75kpuA_Haws" id="75kpuA_Haws" alt="Linear Regression Step by Step: Gradient Descent vs the Normal Equation" caption="AIA Basics · Chapter 2 — Linear regression, step by step: gradient descent and the normal equation, by hand on four points." >}}
+
 ## The Algorithm
 
 

@@ -9,6 +9,8 @@ slug: "pseudocodigo-regresion-lineal"
 
 La regresión lineal es uno de los algoritmos fundamentales del aprendizaje automático. Encuentra la línea (o hiperplano) que mejor se ajusta a los datos minimizando la suma de errores cuadráticos entre las predicciones y los valores reales.
 
+{{< youtube-video url="https://www.youtube.com/watch?v=DpAPCw9lqhE" id="DpAPCw9lqhE" alt="Regresión lineal paso a paso: descenso del gradiente vs. ecuación normal" caption="AIA Básicos · Capítulo 2 — La regresión lineal, paso a paso: descenso del gradiente y ecuación normal, a mano sobre cuatro puntos." >}}
+
 ## El Algoritmo
 
 
