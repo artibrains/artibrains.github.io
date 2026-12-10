@@ -121,6 +121,12 @@ Donde $n$ = muestras, $m$ = características, $k$ = iteraciones.
 
 3. **Escalado de Características**: Siempre normaliza/estandariza las características al usar descenso del gradiente para asegurar una convergencia estable.
 
+## Infografía para imprimir
+
+La regresión lineal, paso a paso, en dos páginas A4: cuatro puntos y la mejor recta, la columna de unos trabajando, el descenso del gradiente y la ecuación normal frente a frente, y un repaso con cinco ideas para ampliar y las palabras clave. Pensada para clase, para repasar o para colgar en la pared.
+
+{{< infographic slug="ch02-pseudocodigo-regresion-lineal" pages="2" title="Infografía: La regresión lineal, paso a paso" >}}
+
 ## Referencias
 
 - **Hastie, T., Tibshirani, R., & Friedman, J.** (2009). *The Elements of Statistical Learning*, Capítulo 3. Springer. [https://hastie.su.domains/ElemStatLearn/](https://hastie.su.domains/ElemStatLearn/) 🇬🇧

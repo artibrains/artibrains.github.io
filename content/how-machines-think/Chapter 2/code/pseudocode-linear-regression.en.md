@@ -119,6 +119,12 @@ Where $n$ = samples, $m$ = features, $k$ = iterations.
 
 3. **Feature Scaling**: Always normalize/standardize features when using gradient descent to ensure stable convergence.
 
+## Printable infographic
+
+Linear regression, step by step, on two US Letter pages: four points and the best line, the column of ones at work, gradient descent and the normal equation side by side, and a review with five ideas to go further and the key words. Made for class, for revision, or for the wall.
+
+{{< infographic slug="ch02-linear-regression-pseudocode" pages="2" title="Infographic: Linear Regression, Step by Step" >}}
+
 ## References
 
 - **Hastie, T., Tibshirani, R., & Friedman, J.** (2009). *The Elements of Statistical Learning*, Chapter 3. Springer. [https://hastie.su.domains/ElemStatLearn/](https://hastie.su.domains/ElemStatLearn/)
